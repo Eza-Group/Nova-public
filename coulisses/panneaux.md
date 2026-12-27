@@ -2,7 +2,7 @@
 
 # Les cartes et les boutons
 
-[![discord.py](https://img.shields.io/badge/discord.py-5865f2?style=flat-square&logo=discord&logoColor=white)](https://discordpy.readthedocs.io) [![Pillow](https://img.shields.io/badge/Pillow-c24fd0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3Qgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiB4PSIzIiB5PSIzIiByeD0iMiIgcnk9IjIiLz4gPGNpcmNsZSBjeD0iOSIgY3k9IjkiIHI9IjIiLz4gPHBhdGggZD0ibTIxIDE1LTMuMDg2LTMuMDg2YTIgMiAwIDAgMC0yLjgyOCAwTDYgMjEiLz48L3N2Zz4%3D)](https://python-pillow.org) ![Une carte, pas dix messages](https://img.shields.io/badge/Une_carte%2C_pas_dix_messages-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTIwIDYgOSAxN2wtNS01Ii8%2BPC9zdmc%2B)
+[![discord.py](../images/badges/discord-py-ff16ad47b4.svg)](https://discordpy.readthedocs.io) [![Pillow](../images/badges/pillow-37db662ba0.svg)](https://python-pillow.org) ![Une carte, pas dix messages](../images/badges/une-carte-pas-dix-messages-62f2a667db.svg)
 
 Beaucoup de bots répondent par une avalanche de messages. Nova a une règle : **une seule carte, qui change**.
 

@@ -2,7 +2,7 @@
 
 # Le site et les paiements
 
-![HTML](https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-b59b00?style=flat-square&logo=javascript&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-0a8a3a?style=flat-square&logo=greensock&logoColor=white) ![Connexion Discord](https://img.shields.io/badge/Connexion_Discord-5865f2?style=flat-square&logo=discord&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635bff?style=flat-square&logo=stripe&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-f38020?style=flat-square&logo=cloudflare&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
+![HTML](../images/badges/html-a10156139e.svg) ![CSS](../images/badges/css-d5d0fbe67d.svg) ![JavaScript](../images/badges/javascript-93b280942c.svg) ![GSAP](../images/badges/gsap-814e156090.svg) ![Connexion Discord](../images/badges/connexion-discord-5928d13024.svg) ![Stripe](../images/badges/stripe-eb1c097cbe.svg) ![Cloudflare](../images/badges/cloudflare-ea181259d3.svg) ![PostgreSQL](../images/badges/postgresql-48f5df652b.svg)
 
 [nova.ezagroup.fr](https://nova.ezagroup.fr) n'est pas un site à part : c'est Nova elle-même qui l'affiche. Un réglage changé dans Discord se voit donc tout de suite sur le site.
 

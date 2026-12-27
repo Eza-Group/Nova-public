@@ -2,7 +2,7 @@
 
 # L'historique et les pourcentages
 
-![Remis à zéro le 23 décembre 2026](https://img.shields.io/badge/Remis_%C3%A0_z%C3%A9ro_le_23_d%C3%A9cembre_2026-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgMTJhOSA5IDAgMCAxIDktOSA5Ljc1IDkuNzUgMCAwIDEgNi43NCAyLjc0TDIxIDgiLz4gPHBhdGggZD0iTTIxIDN2NWgtNSIvPiA8cGF0aCBkPSJNMjEgMTJhOSA5IDAgMCAxLTkgOSA5Ljc1IDkuNzUgMCAwIDEtNi43NC0yLjc0TDMgMTYiLz4gPHBhdGggZD0iTTggMTZIM3Y1Ii8%2BPC9zdmc%2B) ![Rien n'est peint en vert](https://img.shields.io/badge/Rien_n%27est_peint_en_vert-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz4gPHBhdGggZD0ibTkgMTIgMiAyIDQtNCIvPjwvc3ZnPg%3D%3D)
+![Remis à zéro le 23 décembre 2026](../images/badges/remis-a-zero-le-23-decembre-2026-9a9ac67c64.svg) ![Rien n'est peint en vert](../images/badges/rien-n-est-peint-en-vert-765c056e9e.svg)
 
 « 99,9 % de disponibilité », ça sonne bien. Voici ce que ça veut dire, et comment on le calcule.
 

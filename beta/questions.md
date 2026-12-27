@@ -2,7 +2,7 @@
 
 # Les questions fréquentes
 
-![Sans jargon](https://img.shields.io/badge/Sans_jargon-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTIwIDYgOSAxN2wtNS01Ii8%2BPC9zdmc%2B) [![Serveur support](https://img.shields.io/badge/Serveur_support-5865f2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/rjuRmGbFrP) [![Les règles complètes](https://img.shields.io/badge/Les_r%C3%A8gles_compl%C3%A8tes-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE1IDJINmEyIDIgMCAwIDAtMiAydjE2YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMlY3WiIvPiA8cGF0aCBkPSJNMTQgMnY0YTIgMiAwIDAgMCAyIDJoNCIvPiA8cGF0aCBkPSJNMTAgOUg4Ii8%2BIDxwYXRoIGQ9Ik0xNiAxM0g4Ii8%2BIDxwYXRoIGQ9Ik0xNiAxN0g4Ii8%2BPC9zdmc%2B)](https://nova.ezagroup.fr/docs/beta)
+![Sans jargon](../images/badges/sans-jargon-3780b83794.svg) [![Serveur support](../images/badges/serveur-support-698e71033d.svg)](https://discord.gg/rjuRmGbFrP) [![Les règles complètes](../images/badges/les-regles-completes-a957ec1c79.svg)](https://nova.ezagroup.fr/docs/beta)
 
 **Faut-il savoir coder ?**
 Non. Il faut surtout se servir de Nova.

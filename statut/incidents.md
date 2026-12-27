@@ -2,7 +2,7 @@
 
 # Pendant un incident
 
-[![Voir les incidents](https://img.shields.io/badge/Voir_les_incidents-c98a12?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0ibTIxLjczIDE4LTgtMTRhMiAyIDAgMCAwLTMuNDggMGwtOCAxNEEyIDIgMCAwIDAgNCAyMWgxNmEyIDIgMCAwIDAgMS43My0zIi8%2BIDxwYXRoIGQ9Ik0xMiA5djQiLz4gPHBhdGggZD0iTTEyIDE3aC4wMSIvPjwvc3ZnPg%3D%3D)](https://nova.ezagroup.fr/status) [![Forum des incidents](https://img.shields.io/badge/Forum_des_incidents-3f7fe0?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTcuOSAyMEE5IDkgMCAxIDAgNCAxNi4xTDIgMjJaIi8%2BPC9zdmc%2B)](https://discord.gg/rjuRmGbFrP)
+[![Voir les incidents](../images/badges/voir-les-incidents-51c48b403d.svg)](https://nova.ezagroup.fr/status) [![Forum des incidents](../images/badges/forum-des-incidents-803f344eac.svg)](https://discord.gg/rjuRmGbFrP)
 
 Un incident, c'est un problème qui touche plusieurs personnes. Il a un numéro, des étapes datées et des messages de l'équipe.
 

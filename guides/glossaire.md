@@ -2,7 +2,7 @@
 
 # Le petit dictionnaire
 
-![Sans jargon](https://img.shields.io/badge/Sans_jargon-2f9e5b?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTIwIDYgOSAxN2wtNS01Ii8%2BPC9zdmc%2B) ![De A à Z](https://img.shields.io/badge/De_A_%C3%A0_Z-3a3d52?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDd2MTQiLz4gPHBhdGggZD0iTTMgMThhMSAxIDAgMCAxLTEtMVY0YTEgMSAwIDAgMSAxLTFoNWE0IDQgMCAwIDEgNCA0IDQgNCAwIDAgMSA0LTRoNWExIDEgMCAwIDEgMSAxdjEzYTEgMSAwIDAgMS0xIDFoLTZhMyAzIDAgMCAwLTMgMyAzIDMgMCAwIDAtMy0zeiIvPjwvc3ZnPg%3D%3D)
+![Sans jargon](../images/badges/sans-jargon-3780b83794.svg) ![De A à Z](../images/badges/de-a-a-z-0f621896d2.svg)
 
 Un mot t'échappe ? Il est sûrement ici.
 
@@ -50,7 +50,7 @@ Un mot t'échappe ? Il est sûrement ici.
 | **Incident** | Un problème suivi par l'équipe. [Les étapes](../statut/incidents.md) |
 | **Latence** | Le temps d'un aller-retour. Plus c'est petit, mieux c'est |
 | **Lavalink** | Le programme qui fabrique le son. [Les serveurs](../coulisses/serveurs-lavalink.md) |
-| **Nova Lavalink** | Le nom et le logo de nos trois serveurs Lavalink à nous. [Page officielle](../marque/nova-lavalink.md). [![Nova Lavalink](https://img.shields.io/badge/Nova_Lavalink-3a3d52?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iNCIgZmlsbD0id2hpdGUiLz48L3N2Zz4%3D)](https://status-lavalink.ezagroup.org) |
+| **Nova Lavalink** | Le nom et le logo de nos trois serveurs Lavalink à nous. [Page officielle](../marque/nova-lavalink.md). [![Nova Lavalink](../images/badges/nova-lavalink-0913042a59.svg)](https://status-lavalink.ezagroup.org) |
 | **ms** | Milliseconde : un millième de seconde |
 | **Redémarrage** | Nova s'arrête et repart, en quelques secondes |
 | **Requête** | Une question posée à un site ou à un programme |
