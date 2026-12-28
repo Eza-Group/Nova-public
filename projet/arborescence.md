@@ -79,7 +79,7 @@ Nova
 ## Où sont rangées les choses, ici
 
 ```text
-ezagroup/Nova (ce dépôt)
+Eza-Group/Nova-public (ce dépôt)
 ├── README.md         La présentation, en français
 ├── README.en.md      The introduction, in English
 ├── CHANGELOG.md      Les grandes mises à jour

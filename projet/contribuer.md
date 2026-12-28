@@ -14,7 +14,7 @@ Le code de Nova est privé, mais le projet avance **grâce à ceux qui s'en serv
 | **5 minutes** | Raconte un bug avec `/report` |
 | **Quelques minutes par semaine** | [Deviens bêta-testeur](../beta/README.md) : tu essaies les nouveautés avant tout le monde |
 | **Une idée** | `/suggestbot` |
-| **Une faute dans un guide** | [Le formulaire de ce dépôt](https://github.com/ezagroup/Nova/issues/new/choose) |
+| **Une faute dans un guide** | [Le formulaire de ce dépôt](https://github.com/Eza-Group/Nova-public/issues/new/choose) |
 | **Un serveur** | Parle de Nova autour de toi, ou mets [le badge](../marque/README.md) sur ton site |
 
 ## Un bon signalement

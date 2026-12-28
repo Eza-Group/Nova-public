@@ -16,7 +16,7 @@ Colle ce code à l'endroit où tu veux le badge :
 
 ```html
 <a href="https://nova.ezagroup.fr" target="_blank" rel="noopener">
-  <img src="https://raw.githubusercontent.com/ezagroup/Nova/main/marque/badge-partenaire-couleur.png" alt="Partenaire de Nova" height="44">
+  <img src="https://raw.githubusercontent.com/Eza-Group/Nova-public/main/marque/badge-partenaire-couleur.png" alt="Partenaire de Nova" height="44">
 </a>
 ```
 
@@ -29,7 +29,7 @@ Copie ce message et donne-le-lui :
 ```text
 Ajoute le badge « Partenaire de Nova » en bas de toutes les pages de mon site, centré, avec un peu d'espace autour.
 Utilise exactement cette image et ce lien, sans les modifier ni redessiner le logo :
-- Image : https://raw.githubusercontent.com/ezagroup/Nova/main/marque/badge-partenaire-couleur.png
+- Image : https://raw.githubusercontent.com/Eza-Group/Nova-public/main/marque/badge-partenaire-couleur.png
 - Lien au clic : https://nova.ezagroup.fr (dans un nouvel onglet)
 - Texte alternatif : Partenaire de Nova
 - Hauteur : 44 pixels, largeur automatique

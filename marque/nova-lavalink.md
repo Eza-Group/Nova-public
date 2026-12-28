@@ -33,7 +33,7 @@ Les trois ensemble : [status-lavalink.ezagroup.org](https://status-lavalink.ezag
 ## Comment vérifier que c'est un vrai ?
 
 1. **Son adresse finit par `.ezagroup.org`.** Seul EZA GROUP peut créer une adresse à ce nom.
-2. **Il est dans le tableau de cette page**, dans le dépôt officiel `ezagroup/Nova`.
+2. **Il est dans le tableau de cette page**, dans le dépôt officiel `Eza-Group/Nova-public`.
 3. **Il apparaît sur le site de Nova** : [la musique en direct](https://nova.ezagroup.fr/musique) montre les trois serveurs, avec le badge vert officiel.
 
 Le logo tout seul ne prouve rien : une image se copie. L'adresse, non.
@@ -54,15 +54,15 @@ Quand EZA GROUP crée un bot avec de la musique pour quelqu'un, elle peut lui pr
 **Sur un site :**
 
 ```html
-<a href="https://github.com/ezagroup/Nova/blob/main/marque/nova-lavalink.md">
-  <img src="https://raw.githubusercontent.com/ezagroup/Nova/main/marque/badge-lavalink-couleur.png" alt="Propulsé par Nova Lavalink" height="44">
+<a href="https://github.com/Eza-Group/Nova-public/blob/main/marque/nova-lavalink.md">
+  <img src="https://raw.githubusercontent.com/Eza-Group/Nova-public/main/marque/badge-lavalink-couleur.png" alt="Propulsé par Nova Lavalink" height="44">
 </a>
 ```
 
 **Sur une page GitHub :**
 
 ```markdown
-[![Propulsé par Nova Lavalink](https://raw.githubusercontent.com/ezagroup/Nova/main/marque/badge-lavalink-couleur.png)](https://github.com/ezagroup/Nova/blob/main/marque/nova-lavalink.md)
+[![Propulsé par Nova Lavalink](https://raw.githubusercontent.com/Eza-Group/Nova-public/main/marque/badge-lavalink-couleur.png)](https://github.com/Eza-Group/Nova-public/blob/main/marque/nova-lavalink.md)
 ```
 
 **Dans Discord**, en bas des messages du bot ou dans sa bio :

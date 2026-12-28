@@ -19,14 +19,14 @@ Pour ton site :
 
 ```html
 <a href="https://nova.ezagroup.fr">
-  <img src="https://raw.githubusercontent.com/ezagroup/Nova/main/marque/badge-couleur.png" alt="Propulsé par Nova" height="44">
+  <img src="https://raw.githubusercontent.com/Eza-Group/Nova-public/main/marque/badge-couleur.png" alt="Propulsé par Nova" height="44">
 </a>
 ```
 
 Pour une page GitHub :
 
 ```markdown
-[![Propulsé par Nova](https://raw.githubusercontent.com/ezagroup/Nova/main/marque/badge-couleur.png)](https://nova.ezagroup.fr)
+[![Propulsé par Nova](https://raw.githubusercontent.com/Eza-Group/Nova-public/main/marque/badge-couleur.png)](https://nova.ezagroup.fr)
 ```
 
 ## Le badge « Partenaire de Nova »
