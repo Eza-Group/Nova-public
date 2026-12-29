@@ -24,6 +24,8 @@ Tes membres choisissent un poste et répondent à quelques questions, **à l'éc
 > [!NOTE]
 > Nova résume les réponses et dit ce qui manque. Elle ne décide jamais.
 
+[Tout sur le recrutement](https://nova.ezagroup.fr/docs/recrutement)
+
 ## Présenter l'équipe
 
 Une carte montre toute ton équipe, du plus haut au plus bas. Quand un rôle change, la carte suit toute seule. Un menu ouvre la fiche de chacun, avec ce dont il s'occupe.
