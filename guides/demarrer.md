@@ -10,13 +10,22 @@ Nova s'installe en une minute. Tout se fait avec des boutons, et chaque réglage
 
 1. **Ajoute Nova** avec [ce lien](https://discord.com/oauth2/authorize?client_id=1536363240936833055&scope=bot+applications.commands&permissions=8). Il faut la permission « Gérer le serveur ».
 2. **Ouvre le message d'accueil.** Nova crée le salon `updates-nova` et le publie dedans.
-3. **Clique sur « Configurer Nova ».** Elle te propose chaque étape : musique, tickets, logs, nouveautés.
+3. **Clique sur « Configurer Nova ».** Elle te propose sept étapes : sécurité, bienvenue, règlement, tickets, logs, musique et nouveautés.
 4. **Essaie !** Rejoins un vocal et tape `/play`, ou écris `@Nova`.
 
 > [!TIP]
 > Ton serveur n'apparaît pas dans la liste ? Tu n'as pas la permission « Gérer le serveur ». Demande à son propriétaire.
 
 <img src="../images/captures/installation.png" alt="L'installation de Nova" width="760">
+
+## Et ensuite ?
+
+| Ton serveur | Les guides à lire d'abord |
+|---|---|
+| **Un serveur RP** | [Un serveur RP](roleplay.md), [Ton équipe](equipe.md), [Tickets](tickets.md) |
+| **Une communauté** | [Niveaux et badges](niveaux.md), [Économie](economie.md), [Salons à la demande](vocaux.md) |
+| **Un créateur** | [Vidéos et lives](alertes.md), [Accueil et messages](accueil.md) |
+| **Une équipe qui grandit** | [Ton équipe](equipe.md), [Logs](logs.md), [Modération](moderation.md) |
 
 ## Les commandes à retenir
 

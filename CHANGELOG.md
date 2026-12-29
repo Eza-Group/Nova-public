@@ -8,6 +8,29 @@ Les grandes mises à jour de Nova. Le détail, avec les images et les démonstra
 
 ![Nouveau](images/badges/nouveau-814768f606.svg) ![Amélioré](images/badges/ameliore-089955ea84.svg) ![Corrigé](images/badges/corrige-dcbe51bd77.svg)
 
+## 29 décembre 2026 · Recruter, sans quitter Discord
+
+![Nouveau](images/badges/nouveau-814768f606.svg)
+- [Le recrutement](guides/equipe.md) : tes membres postulent à l'écrit, ton équipe lit à plusieurs, et Nova suit la période d'essai
+- [La carte de ton équipe](guides/equipe.md), du plus haut au plus bas, toujours à jour
+- [Les alertes de chaînes](guides/alertes.md) : tes vidéos et tes lives YouTube et Twitch, annoncés tout seuls, et Nova dans ton direct
+- Huit jeux dans `/jeux`, le visage de Nova sur ton serveur, et des rôles automatiques après un moment ou au retour
+
+![Amélioré](images/badges/ameliore-089955ea84.svg)
+- Le démarrage rapide de `/config` : sept étapes pour l'essentiel, puis ce qui va avec ton serveur
+- Cinq nouveaux guides ici, et la liste des commandes à jour
+
+## 28 décembre 2026 · Donne vie à ton serveur
+
+![Nouveau](images/badges/nouveau-814768f606.svg)
+- [Les cartes d'identité RP](guides/roleplay.md), vérifiées selon tes règles
+- [Les niveaux](guides/niveaux.md), avec des écussons, des badges et un classement
+- [La prise de service](guides/equipe.md), pour compter les heures de chacun
+- [Les salons à la demande](guides/vocaux.md) : un vocal par groupe, qui s'efface tout seul
+
+![Amélioré](images/badges/ameliore-089955ea84.svg)
+- La modération, refaite : un historique clair et des étapes automatiques
+
 ## 25 décembre 2026 · Un bot aussi peut être piraté
 
 ![Nouveau](images/badges/nouveau-814768f606.svg)

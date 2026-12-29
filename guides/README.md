@@ -1,6 +1,6 @@
 # Les guides de Nova
 
-Trente-cinq guides. Commence par [Bien démarrer](demarrer.md), et ouvre les autres quand tu en as besoin.
+Quarante guides. Commence par [Bien démarrer](demarrer.md), et ouvre les autres quand tu en as besoin.
 | [**Le panneau /config**](config.md) | Tout régler au même endroit |
 
 ### Commencer
@@ -35,6 +35,8 @@ Trente-cinq guides. Commence par [Bien démarrer](demarrer.md), et ouvre les aut
 | [**Logs**](logs.md) | Garder une trace de ce qui se passe |
 | [**Tickets**](tickets.md) | Installer un support propre pour ton équipe |
 | [**Support vocal**](support-vocal.md) | Une salle d'attente vocale pour ton équipe |
+| [**Ton équipe**](equipe.md) | Recruter, présenter ton équipe, compter les heures |
+| [**Un serveur RP**](roleplay.md) | Des cartes d'identité pour tes personnages |
 
 ### Animer
 
@@ -42,6 +44,9 @@ Trente-cinq guides. Commence par [Bien démarrer](demarrer.md), et ouvre les aut
 |---|---|
 | [**Accueil et messages**](accueil.md) | Bienvenue, départs et messages programmés |
 | [**Économie**](economie.md) | Les coins, les missions, la boutique et les cagnottes |
+| [**Niveaux et badges**](niveaux.md) | Récompenser ceux qui participent |
+| [**Salons à la demande**](vocaux.md) | Un vocal pour chaque groupe, qui s'efface tout seul |
+| [**Vidéos et lives**](alertes.md) | Tes vidéos et tes lives, annoncés tout seuls |
 | [**Communauté**](communaute.md) | Le bump, les votes, les profils et les badges |
 | [**Faire grandir son serveur**](bump.md) | Le bump, l'annuaire et une fiche qui donne envie |
 | [**Profils et badges**](profils.md) | Se présenter, se rencontrer, demander un badge |

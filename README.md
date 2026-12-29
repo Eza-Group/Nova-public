@@ -112,7 +112,9 @@ Nova a été attaquée et chronométrée sur une copie en décembre 2026. Les de
 | <img src="images/icones/securite.png" width="30" alt=""> | **Sécurité** : neuf protections, mode raid, cahier de l'attaque, équipe anti-raid | `/securite` `/logs` `/sanctions` |
 | <img src="images/icones/tickets.png" width="30" alt=""> | **Tickets** : assistant IA, prise en charge, avis, transcription en ligne | `/config` |
 | <img src="images/icones/economie.png" width="30" alt=""> | **Économie** : récompense du jour, missions, boutique, cagnottes | `/coins` `/boutique` |
-| <img src="images/icones/accueil.png" width="30" alt=""> | **Accueil** : bienvenue, départs, messages programmés | `/config` |
+| <img src="images/icones/accueil.png" width="30" alt=""> | **Accueil** : bienvenue, rôles automatiques, règlement, messages programmés | `/config` |
+| <img src="images/icones/aide.png" width="30" alt=""> | **Équipe et RP** : recrutement, carte de l'équipe, prise de service, cartes d'identité | `/config` `/service` `/identite` |
+| <img src="images/icones/economie.png" width="30" alt=""> | **Animer** : niveaux et badges, salons à la demande, alertes YouTube et Twitch, huit jeux | `/niveau` `/classement` `/jeux` |
 | <img src="images/icones/bump.png" width="30" alt=""> | **Faire connaître son serveur** : bump, annuaire, votes | `/bump` `/vote` |
 | <img src="images/icones/aide.png" width="30" alt=""> | **Être aidé** : support, signalement, urgence | `/help` `/support` `/sos` |
 
@@ -171,6 +173,8 @@ Le guide complet est ici : [Bien démarrer](guides/demarrer.md).
 | [**Sécurité**](guides/securite.md) | Activer les neuf protections et les tester |
 | [**Logs**](guides/logs.md) | Garder une trace de ce qui se passe |
 | [**Tickets**](guides/tickets.md) | Installer un support propre pour ton équipe |
+| [**Ton équipe**](guides/equipe.md) | Recruter, présenter ton équipe, compter les heures |
+| [**Un serveur RP**](guides/roleplay.md) | Des cartes d'identité pour tes personnages |
 
 ### Animer
 
@@ -178,6 +182,9 @@ Le guide complet est ici : [Bien démarrer](guides/demarrer.md).
 |---|---|
 | [**Accueil et messages**](guides/accueil.md) | Bienvenue, départs et messages programmés |
 | [**Économie**](guides/economie.md) | Les coins, les missions, la boutique et les cagnottes |
+| [**Niveaux et badges**](guides/niveaux.md) | Récompenser ceux qui participent |
+| [**Salons à la demande**](guides/vocaux.md) | Un vocal pour chaque groupe, qui s'efface tout seul |
+| [**Vidéos et lives**](guides/alertes.md) | Tes vidéos et tes lives, annoncés tout seuls |
 | [**Communauté**](guides/communaute.md) | Le bump, les votes, les profils et les badges |
 
 ### Pratique

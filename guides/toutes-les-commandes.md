@@ -2,9 +2,9 @@
 
 # Toutes les commandes
 
-![87 commandes](../images/badges/87-commandes-b5d55539c4.svg) ![/help](../images/badges/help-012ee00e8e.svg) [![Documentation](../images/badges/documentation-2b4fa86271.svg)](https://nova.ezagroup.fr/docs/commandes)
+![93 commandes](../images/badges/93-commandes.svg) ![/help](../images/badges/help-012ee00e8e.svg) [![Documentation](../images/badges/documentation-2b4fa86271.svg)](https://nova.ezagroup.fr/docs/commandes)
 
-Les **87 commandes** de Nova, au 23 décembre 2026. Tu n'as pas à les retenir : `/help` les range et les cherche pour toi.
+Les **93 commandes** de Nova, au 29 décembre 2026. Tu n'as pas à les retenir : `/help` les range et les cherche pour toi.
 
 « Admins » veut dire qu'il faut un droit sur le serveur : le gérer, modérer, ou gérer les rôles, selon la commande.
 
@@ -52,6 +52,7 @@ Les **87 commandes** de Nova, au 23 décembre 2026. Tu n'as pas à les retenir :
 | `/coins` | Ton solde, la récompense du jour, les missions |  |
 | `/boutique` | La boutique et les cagnottes du serveur |  |
 | `/vote` | Vote pour Nova et gagne des coins |  |
+| `/jeux` | Joue contre Nova, tente un quiz ou défie un ami |  |
 
 ## Profils
 
@@ -59,6 +60,9 @@ Les **87 commandes** de Nova, au 23 décembre 2026. Tu n'as pas à les retenir :
 |---|---|:-:|
 | `/profil` | Ta fiche, tes amis, tes badges |  |
 | `/decouvrir` | Trouve des gens qui te ressemblent |  |
+| `/niveau` | Ta carte de niveau, ou celle de quelqu'un |  |
+| `/classement` | Le classement des niveaux du serveur |  |
+| `/identite` | Ta carte d'identité RP, ou contrôler celle de quelqu'un |  |
 
 ## Régler son serveur
 
@@ -66,6 +70,8 @@ Les **87 commandes** de Nova, au 23 décembre 2026. Tu n'as pas à les retenir :
 |---|---|:-:|
 | `/config` | Tous les réglages au même endroit | Admins |
 | `/bump` | Fait remonter le serveur dans l'annuaire |  |
+| `/service` | Prends ton service et regarde tes heures |  |
+| `/live` | Règle Nova dans ton direct Twitch |  |
 | `/role add` | Donne un rôle | Admins |
 | `/role remove` | Retire un rôle | Admins |
 | `/role random` | Donne un rôle à des membres au hasard | Admins |
@@ -111,6 +117,7 @@ Les **87 commandes** de Nova, au 23 décembre 2026. Tu n'as pas à les retenir :
 | `/lock` | Verrouille un salon | Admins |
 | `/unlock` | Le déverrouille | Admins |
 | `/slowmode` | Règle le mode lent | Admins |
+| `/move` | Déplace des gens d'un vocal à un autre | Admins |
 
 ## Premium et achats
 

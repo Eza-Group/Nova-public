@@ -41,6 +41,12 @@ Tu peux aussi envoyer un message privé, donner un rôle à l'arrivée, et annon
 
 Un serveur peut avoir 25 messages. Si l'un ne part pas, Nova prévient en privé la personne qui l'a créé.
 
+## Donner des rôles tout seul
+
+Dans `/config`, **Rôles automatiques** : un rôle dès l'arrivée ou quand le règlement est accepté, un autre après 7 jours, et les anciens rôles rendus à ceux qui reviennent dans les 30 jours. Un rôle de modérateur n'est jamais donné tout seul.
+
+[Tout sur les rôles automatiques](https://nova.ezagroup.fr/docs/roles-automatiques)
+
 ---
 
 <div align="center">
