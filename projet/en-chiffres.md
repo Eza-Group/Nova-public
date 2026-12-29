@@ -2,21 +2,21 @@
 
 # Nova en chiffres
 
-![Python](../images/badges/python-b55fee837b.svg) ![Plus de 112 000 lignes](../images/badges/plus-de-112-000-lignes-5fb4b2f4ea.svg) ![Compté automatiquement](../images/badges/compte-automatiquement-94ffd462fa.svg)
+![Python](../images/badges/python-b55fee837b.svg) ![Plus de 162 000 lignes](../images/badges/plus-de-162-000-lignes.svg) ![Compté automatiquement](../images/badges/compte-automatiquement-94ffd462fa.svg)
 
-<img src="../images/chiffres.png" alt="Nova en chiffres : 114 000 lignes de Python, 307 fichiers, 496 mises à jour, 982 vérifications automatiques, 86 commandes" width="100%">
+<img src="../images/chiffres.png" alt="Nova en chiffres : 162 000 lignes de Python, 496 fichiers, 669 mises à jour, 1 863 vérifications automatiques, 93 commandes" width="100%">
 
-Compté le **23 décembre 2026**, directement dans le projet.
+Compté le **29 décembre 2026**, directement dans le projet.
 
 | | Nombre | Comment c'est compté |
 |---|--:|---|
-| **Lignes de Python** | 114 633 | Bot, site et tests, avec les commentaires et les lignes vides |
-| **Fichiers Python** | 307 | Sans les copies ni les fichiers de travail |
-| **Mises à jour enregistrées** | 496 | Depuis le 8 décembre 2025, dont plus de 280 en décembre 2026 |
-| **Vérifications automatiques** | 982 | Lancées avant chaque mise en ligne |
-| **Commandes** | 86 | Celles ouvertes à tous et aux admins |
-| **Pages de documentation** | 39 | [Sur le site](https://nova.ezagroup.fr/docs) |
-| **Pages dans ce dépôt** | 76 | Guides, coulisses, statut, projet et audits |
+| **Lignes de Python** | 162 250 | Bot, site et tests, avec les commentaires et les lignes vides |
+| **Fichiers Python** | 496 | Sans les copies ni les fichiers de travail |
+| **Mises à jour enregistrées** | 669 | Depuis le 8 décembre 2025, dont plus de 480 en décembre 2026 |
+| **Vérifications automatiques** | 1 863 | Lancées avant chaque mise en ligne |
+| **Commandes** | 93 | Celles ouvertes à tous et aux admins |
+| **Pages de documentation** | 52 | [Sur le site](https://nova.ezagroup.fr/docs) |
+| **Pages dans ce dépôt** | 113 | Guides, coulisses, statut, projet et audits |
 
 Le nombre de lignes a baissé d'environ 3 500 pendant le grand rangement du 23 décembre : du vieux code a été retiré.
 

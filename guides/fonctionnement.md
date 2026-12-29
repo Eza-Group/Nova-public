@@ -2,7 +2,7 @@
 
 # Comment fonctionne Nova
 
-[![Nova Lavalink](../images/badges/nova-lavalink-0913042a59.svg)](https://status-lavalink.ezagroup.org) ![Python 3.11](../images/badges/python-3-11-f682fe351a.svg) ![discord.py 2.7](../images/badges/discord-py-2-7-b9249e2786.svg) ![PostgreSQL](../images/badges/postgresql-48f5df652b.svg) ![Neon](../images/badges/neon-41214bdf42.svg) ![Google Gemini](../images/badges/google-gemini-fd23f7a044.svg) ![Groq en secours](../images/badges/groq-en-secours-e842289b6d.svg) ![Lavalink 4](../images/badges/lavalink-4-0156a3f8f0.svg) ![Stripe](../images/badges/stripe-eb1c097cbe.svg) ![Cloudflare](../images/badges/cloudflare-ea181259d3.svg) ![Render](../images/badges/render-1a8b02e740.svg) ![Better Stack](../images/badges/better-stack-0665f3156c.svg) ![GitHub](../images/badges/github-4268881833.svg)
+[![Nova Lavalink](../images/badges/nova-lavalink-0913042a59.svg)](https://status-lavalink.ezagroup.org) ![Python 3.14](../images/badges/python-3-14.svg) ![discord.py 2.7](../images/badges/discord-py-2-7-b9249e2786.svg) ![PostgreSQL](../images/badges/postgresql-48f5df652b.svg) ![Neon](../images/badges/neon-41214bdf42.svg) ![Google Gemini](../images/badges/google-gemini-fd23f7a044.svg) ![Groq en secours](../images/badges/groq-en-secours-e842289b6d.svg) ![Lavalink 4](../images/badges/lavalink-4-0156a3f8f0.svg) ![Stripe](../images/badges/stripe-eb1c097cbe.svg) ![Cloudflare](../images/badges/cloudflare-ea181259d3.svg) ![Render](../images/badges/render-1a8b02e740.svg) ![Better Stack](../images/badges/better-stack-0665f3156c.svg) ![GitHub](../images/badges/github-4268881833.svg)
 
 Ce qui se passe quand tu tapes une commande, expliqué simplement. Le code reste privé, mais l'idée générale est ici.
 
