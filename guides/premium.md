@@ -27,6 +27,7 @@ Tout ce qui fait tourner un serveur est gratuit : musique, sécurité, tickets, 
 | **Types de tickets** | 10 | 25 |
 | **Nom et personnalité de l'IA** | | Au choix |
 | **Couleur des messages de Nova** | | Au choix |
+| **Photo et bannière de Nova sur ton serveur** | | Au choix |
 | **Support** | Normal | Prioritaire |
 
 ## Gérer son abonnement
