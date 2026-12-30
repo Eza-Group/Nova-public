@@ -2,7 +2,7 @@
 
 # Les audits
 
-Nova est attaquée et chronométrée sur une copie, puis corrigée. Chaque audit est publié en entier : la méthode, les résultats, les corrections et les limites.
+Nova est attaquée et chronométrée sur une copie, puis corrigée. Entre deux audits, les nouveautés sont relues. Chaque audit est publié en entier : la méthode, les résultats, les corrections et les limites.
 
 <div align="center">
 <table>
@@ -16,6 +16,7 @@ Nova est attaquée et chronométrée sur une copie, puis corrigée. Chaque audit
 | Audit | Date | Ce qui a été testé | Résultat | |
 |---|---|---|---|---|
 | [**Sécurité**](securite-2026-12/README.md) | 23 décembre 2026 | Bot, site, paiements, IA, données, sauvegardes | 21 failles corrigées | [PDF](securite-2026-12/audit-securite-nova-2026-12.pdf) |
+| [**Contrôle des nouveautés**](controle-2026-12-30/README.md) | 30 décembre 2026 | Ce qui a été ajouté depuis l'audit du 23 décembre, par relecture du code | 3 failles corrigées, aucune grave | |
 | [**Vitesse**](vitesse-2026-12/README.md) | 23 décembre 2026 | Commandes, panneaux, musique, IA, site, forte charge | 8 lenteurs corrigées, 100 commandes par seconde | [PDF](vitesse-2026-12/audit-vitesse-nova-2026-12.pdf) |
 
 ## Aller droit au but

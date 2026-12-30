@@ -89,6 +89,7 @@ Eza-Group/Nova-public (ce dépôt)
 ├── beta/             Essayer les nouveautés avant tout le monde
 ├── audits/           Ce qui a été testé, trouvé et corrigé
 │   ├── securite-2026-12/   Le rapport, ses images et son PDF
+│   ├── controle-2026-12-30/   La relecture des nouveautés
 │   └── vitesse-2026-12/    Le rapport, ses images et son PDF
 ├── projet/           Sa taille, son histoire, la suite
 ├── images/

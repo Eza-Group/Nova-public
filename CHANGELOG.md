@@ -8,6 +8,11 @@ Les grandes mises à jour de Nova. Le détail, avec les images et les démonstra
 
 ![Nouveau](images/badges/nouveau-814768f606.svg) ![Amélioré](images/badges/ameliore-089955ea84.svg) ![Corrigé](images/badges/corrige-dcbe51bd77.svg)
 
+## 30 décembre 2026 · Les nouveautés, relues
+
+![Corrigé](images/badges/corrige-dcbe51bd77.svg)
+- 3 failles de sécurité dans les nouveautés, aucune grave : [le contrôle](audits/controle-2026-12-30/README.md)
+
 ## 29 décembre 2026 · Recruter, sans quitter Discord
 
 ![Nouveau](images/badges/nouveau-814768f606.svg)

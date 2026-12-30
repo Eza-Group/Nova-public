@@ -84,6 +84,8 @@ flowchart LR
 
 [L'audit de sécurité de décembre 2026](../audits/securite-2026-12/README.md) : 3 271 essais sur le bot, 246 sur le site, **21 failles trouvées et corrigées**, toutes publiées.
 
+[Le contrôle du 30 décembre 2026](../audits/controle-2026-12-30/README.md) : les nouveautés relues une semaine plus tard, **3 failles trouvées et corrigées**, aucune grave.
+
 ---
 
 <div align="center">
